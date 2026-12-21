@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.15-trixie-slim
+FROM ghcr.io/astral-sh/uv:0.14.0-trixie-slim
 
 ARG DEBIAN_FRONTEND=noninteractive
 RUN /usr/bin/apt-get update \
